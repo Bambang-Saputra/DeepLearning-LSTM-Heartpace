@@ -1,0 +1,9 @@
+metric,value
+tests used,992.0
+people,857.0
+MAE of 220 - age for maximum HR (bpm),8.25
+test MAE (bpm),8.2
+test RMSE (bpm),11.2
+personal threshold (bpm),22.17
+points flagged by age rule (%),22.16
+points flagged by personal rule (%),2.19
